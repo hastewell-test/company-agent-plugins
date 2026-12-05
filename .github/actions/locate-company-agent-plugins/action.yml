@@ -1,0 +1,14 @@
+name: Locate company agent plugins
+description: Outputs the path of the folder the company agent plugins were downloaded to.
+
+outputs:
+  folder-path:
+    description: The path of the folder the company agent plugins were downloaded to.
+    value: ${{ steps.locate.outputs.folder-path }}
+
+runs:
+  using: composite
+  steps:
+    - id: locate
+      shell: bash
+      run: bash "$GITHUB_ACTION_PATH/locate-company-agent-plugins.sh"

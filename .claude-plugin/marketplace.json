@@ -1,0 +1,8 @@
+{
+  "name": "hastewell",
+  "description": "The plugins that the organization offers to its agents.",
+  "owner": {
+    "name": "hastewell"
+  },
+  "plugins": []
+}
